@@ -1,4 +1,4 @@
-#Requires -Version 5.1
+﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
     Развертывание конфигурации Mosquitto на роутер KeeneticOS (Xiaomi R3G v1).
